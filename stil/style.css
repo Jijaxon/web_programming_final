@@ -1,0 +1,502 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: white;
+}
+.hero-overlay {
+    position: relative;
+    width: 100%;
+}
+.trv-img {
+    width: 100%;
+    height: 800px;
+    display: block;
+}
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    border-style: double;
+}
+
+.hero-text h2 {
+    font-size: 18px; 
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px; 
+}
+
+.hero-text h1 {
+    font-size: 48px; 
+    font-weight: bold;
+    margin: 0;
+}
+.logo {
+    font-size: 24px;           /* Yozuv kattaligi */
+    padding: 10px;
+    font-weight: bold;         /* Qalin yozuv */
+    color: rgb(16, 15, 15);              /* Matn rangi */
+    font-family: Arial, sans-serif; /* Shrift */
+}
+
+.icon, .icon1, .icon2, .icon3 {
+    width: 60px; 
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto; 
+}
+
+.menu-icon {
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px;
+    color: rgb(2, 2, 2);
+    border-radius: 6px;
+}
+.hero {
+    text-align: center;
+    color: rgb(41, 212, 32);
+}
+.features {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+}
+.feature {
+    width: 200px;
+    height: 250px;
+    max-width: 300px;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    min-height: 200px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.text-container {
+    position: absolute;
+    width: 450px;
+    height: 250px;
+    top: 1500px;
+    left: 800px; /* Moves it to the right */
+    transform: none; /* Removes the previous left alignment */
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+}
+.guide-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    font-size: 40px; /* bu yerda sonni istagancha o'zgartirishingiz mumkin */
+    font-weight: bold; /* yozuvni qalin qilish uchun */
+}
+
+.fon {
+    top: 80px;
+    width: 90vw;      /* To'liq ekran eni */
+    height: 100px;     /* 100px balandlik */
+    padding: 80px;
+    background-color: #d2d2d2; /* Rang ixtiyoriy */
+    text-align: center;
+}
+.fon a {
+    color: #333;
+    text-decoration: underline;
+    margin-top: 30px; /* Linkni pastroqqa tushiradi */
+    font-size: 16px; /* Kerak bo‘lsa o‘lchamni sozlang */
+}
+.travel-story {     
+    display: block;
+    padding: 5px;
+    max-width: 1200px;
+    margin: 0px;
+    background-color: #fff; /* Adjust as needed */
+}
+
+.image-container img.heart {
+    width: 350px;
+    height: auto;
+    object-fit: contain; /* Preserves image shape */
+    display: block;
+    padding: 300px;
+}
+
+.image-container img {
+    width: 300px;
+    border-radius: 50%;
+}
+
+.travel-section {
+  width: 100%;
+  margin-top: 0px;
+  font-family: sans-serif;
+}
+
+/* Top 4 images in a row */
+.card-block {
+    width: 85vw;
+    display: flex;
+    justify-content: flex-start; /* Chapdan boshlab joylashadi */
+    flex-wrap: nowrap; /* Отключаем перенос на новую строку */
+    align-items: flex-start;
+    gap: 0; /* Убираем промежутки между карточками */
+    text-align: center;
+    padding: 0px;
+}
+
+.card-block .card {
+    width: 29%; /* Каждая карточка занимает 25% ширины (4 в ряд) */
+    height: 550px;
+    min-width: 300px; /* Минимальная ширина карточки */
+    background-color: #f8f4ec;
+    border-radius: 0;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    flex-shrink: 0; /* Запрещаем уменьшение ширины */
+    text-align: center;
+    padding: 0px;
+}
+
+.card-block .card .card-poster-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.card-block .card .card-databox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    font-family: 'Garmit', sans-serif;
+    font-size: 34px;
+    color: #ffffff;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+    .card-block .card {
+        flex: 1 1 calc(33.333% - 10px); /* 3 in a row */
+    }
+}
+
+@media (max-width: 768px) {
+    .card-block .card {
+        flex: 1 1 calc(50% - 10px); /* 2 in a row */
+    }
+    .hero-text h1 {
+        font-size: 36px;
+    }
+    .text-container {
+        position: static;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .card-block .card {
+        flex: 1 1 100%; /* 1 in a row */
+    }
+    .hero-text h1 {
+        font-size: 28px;
+    }
+    .gray-background {
+        height: 300px;
+        top: auto;
+        position: relative;
+    }
+    .features {
+        position: relative;
+        top: auto;
+        transform: none;
+    }
+    .feature {
+        width: 100%;
+        height: auto;
+    }
+}
+
+.main-image1{
+    width: 450px;
+    height: 600px;
+    position: absolute;
+    top: 3000px;
+    left: 100px;
+}
+.main-image1 img{
+    width: 100%;
+    height: 100%;
+}
+
+.main-image2{
+    width: 450px;
+    height: 600px;
+    position: absolute;
+    top: 2700px;
+    left: 650px;
+}
+.main-image2 img{
+    width: 100%;
+    height: 100%;
+}
+
+.main-image3{
+    width: 100%;
+    height: 980px;
+}
+
+.green-img{
+    width: 700px;
+    height: 400px;
+    background-color: #94a33c;
+    position: absolute;
+    top: 2850px;
+    left: 0;
+    z-index: -11;
+}
+
+.text1{
+    width: auto;
+    height: auto;
+    position: absolute;
+    top: 2800px;
+    left: 1200px;
+}
+.images .text1 h2{
+    font-size: 50px;
+    text-align: left;
+}
+.text1 p:last-child{
+    text-align: left;
+    font-size: 30px;
+    margin-right: 30px;
+}
+.text1 p:first-child{
+    background-color: #84c50b;
+    font-size: xx-large;
+}
+
+.footer-img{
+    width: 100%;
+    height: 1000px;
+    background-image: url(ocean.jpg);
+}
+.footer-img div:first-child{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 450px;
+    position: relative;
+    top: 350px;
+    left: 1000px;
+    color: white;
+    border: black;
+}
+.footer-img div h1{
+    font-size: 60px;
+    text-align: right;
+}
+.footer-img div p{
+    font-size: 20px;
+    text-align: right;
+}
+.footer-btn{
+    font-size: 20px;
+    width: 200px;
+    text-align: center;
+    position: relative;
+    left: 150px;
+    padding: 20px;
+    border-left: 6px solid white;
+    border-right: 6px solid white;
+    border-top: 6px solid white;
+    border-bottom: 6px solid white;
+}
+
+.footer1{
+    width: 100%;
+    height: 1000px;
+}
+.footer1-text{
+    width: 700px;
+    height: 600px;
+    position: relative;
+    top: 150px;
+    left: 100px;
+    display: flex;
+    flex-direction: column;
+}
+.footer1-text h1{
+    font-size: 60px;
+    color: #94a33c;
+}
+.footer1-text p{
+    font-size: 25px;
+}
+.footer1-text div{
+    width: 350px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    padding: 30px;
+    text-align: center;
+}
+
+.footer1-img{
+    width: 600px;
+    height: 800px;
+    position: relative;
+    top: -500px;
+    left: 1000px;
+}
+.footer1-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.footer1-o{
+    background-color: #94a33c;
+    border-radius: 50%;
+    width: 400px;
+    height: 400px;
+    position: relative;
+    top: -1100px;
+    left: 800px;
+}
+
+
+.footer2{
+    width: 100%;
+    height: 900px;
+    background-image: url(ocean.jpg);
+}
+.footer2-menu{
+    width: 500px;
+    height: auto;
+    background-color: rgb(39, 39, 39);
+    position: relative;
+    top: 200px;
+    left: 100px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+
+.div1 {
+    grid-column: span 2 / span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.div1 h2{
+    font-size: 50px;
+    margin: 15px;
+    margin-top: 30px;
+}
+.div1 p{
+    width: 350px;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.div2, .div3 {
+    grid-row-start: 2;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.div2 img, .div3 img, .div4 img{
+    width: 100px;
+    height: 100px;
+}
+.div2 h2, .div2 p, .div3 h2, .div3 a, .div4 h2, .div4 p{
+    margin: 10px;
+}
+
+.div4{
+    grid-row-start: 3;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.div5{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 10px;
+    color: white;
+    margin-right: 6px;
+}
+
+.div7 {
+    grid-column: span 3 / span 3;
+    text-align: center;
+}
+.div7 p{ font-size: 24px; margin: 50px; margin-bottom: 10px;}
+
+.div8, .div9, .div10{
+    grid-row-start: 2;
+    height: 68px;
+    text-align: center;
+}
+.div8 img, .div9 img, .div10 img{
+    width: 60%;
+    height: 60%;
+}
+
+.footer3{
+    width: 100%;
+    height: 250px;
+    background-color: #94a33c;
+    position: relative;
+    top: -16px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer3 p{
+    width: 500px;
+    font-size: 20px;
+}
